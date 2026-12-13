@@ -127,18 +127,3 @@ Versatile technology professional with expertise in **software development**, **
 - Engineered features from clinical and demographic variables to enhance model performance
 - Conducted exploratory data analysis (EDA) using Python and DHIS2 analytics tools
 
----
-
-## 📊 GitHub Stats & Activity
-
-<div align="center">
-  
-![Tadiwanashe's GitHub Stats](https://github-readme-stats.vercel.app/api?username=tadiwanashe-vurumu&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&text_color=c9d1d9)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tadiwanashe-vurumu&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=tadiwanashe-vurumu&theme=dark&hide_border=true&background=0d1117&ring=1f6feb&fire=1f6feb&currStreakLabel=58a6ff)
-
-</div>
-
----
